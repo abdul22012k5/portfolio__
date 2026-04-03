@@ -1,0 +1,843 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shaik Abdul Rahiman | ECE Engineer Portfolio</title>
+    <meta name="description"
+        content="Professional portfolio of Shaik Abdul Rahiman, a B.Tech Electronics & Communication Engineering student at GMRIT, passionate about IoT, Embedded Systems, and Automotive Tech." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- =========== NAV =========== -->
+    <nav id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo" id="nav-logo-link">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-name">Abdul Rahiman</span>
+                <span class="logo-bracket"> /&gt;</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- =========== HERO =========== -->
+    <section id="hero" aria-label="Hero section">
+        <canvas id="hero-canvas"></canvas>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-inner">
+            <!-- LEFT: circular glowing photo -->
+            <div class="hero-photo">
+                <div class="hero-photo-ring">
+                    <div class="hero-photo-inner">
+                        <img src="profile.png" alt="Shaik Abdul Rahiman" />
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT: text content -->
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span>Open to Internships &amp; Full-Time Opportunities</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="hero-greeting">Hello, I'm</span>
+                    <span class="hero-name" id="typed-name">Abdul Rahiman</span>
+                </h1>
+                <div class="hero-typewriter">
+                    <span class="typewriter-prefix">And I'm a </span>
+                    <span class="typewriter-text" id="typewriter"></span>
+                    <span class="typewriter-cursor">|</span>
+                </div>
+                <p class="hero-description">
+                    B.Tech Electronics &amp; Communication Engineering student at GMRIT, Rajam.
+                    Building smart embedded systems, IoT solutions &amp; exploring automotive tech.
+                </p>
+                <div class="hero-socials">
+                    <a href="https://github.com/abdul22012k5" target="_blank" class="social-link" id="hero-github" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/shaik-abdul-rahiman-256409334/" target="_blank" class="social-link" id="hero-linkedin" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="mailto:skabdulrahiman539@gmail.com" class="social-link" id="hero-email" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="tel:+917981244581" class="social-link" id="hero-phone" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+                </div>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary" id="hero-view-work"><span>View My Work</span><i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#contact" class="btn btn-secondary" id="hero-hire-me"><span>Hire Me</span><i class="fa-solid fa-paper-plane"></i></a>
+                    <a href="resume.pdf" class="btn btn-ghost" id="hero-resume" download><i class="fa-solid fa-download"></i><span>Resume</span></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- STATS BAR at bottom -->
+        <div class="hero-stats">
+            <div class="hero-stats-inner">
+                <div class="stat-item"><span class="stat-number" data-target="5">0</span><span class="stat-label">Projects Completed</span></div>
+                <div class="stat-item"><span class="stat-number" data-target="4">0</span><span class="stat-label">Prizes Won</span></div>
+                <div class="stat-item"><span class="stat-number" data-target="2">0</span><span class="stat-label">Certifications Earned</span></div>
+                <div class="stat-item"><span class="stat-number" data-target="1">0</span><span class="stat-label">Patent Filed</span></div>
+            </div>
+        </div>
+
+        <div class="hero-scroll-indicator" id="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+
+
+    <!-- =========== ABOUT =========== -->
+    <section id="about" class="section" aria-label="About section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">01 — About Me</span>
+                <h2 class="section-title">Who I Am</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-image-wrap">
+                    <div class="about-image-3d" id="about-image-3d">
+                        <div class="about-img-container">
+                            <img src="profile.png" alt="Shaik Abdul Rahiman — ECE Engineer" class="profile-img"
+                                id="profile-img" />
+                            <div class="about-img-glow"></div>
+                        </div>
+                        <div class="about-floating-badge badge-1">
+                            <i class="fa-solid fa-microchip"></i>
+                            <span>Embedded Systems</span>
+                        </div>
+                        <div class="about-floating-badge badge-2">
+                            <i class="fa-solid fa-wifi"></i>
+                            <span>IoT Developer</span>
+                        </div>
+                        <div class="about-floating-badge badge-3">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <span>B.Tech ECE</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <p class="about-intro">
+                        I'm a passionate <strong>Electronics & Communication Engineering student</strong> with a deep
+                        interest in IoT, embedded systems, and automotive technologies. From designing PCBs and building
+                        smart monitoring systems to exploring Edge AI and the CAN protocol, I build solutions that
+                        bridge the hardware-software gap.
+                    </p>
+                    <p class="about-text">
+                        Currently in my 3rd year at GMRIT, Rajam, I've filed a patent, won multiple project expos,
+                        completed an industrial IoT internship, and am actively working on QNX RTOS and automotive
+                        embedded systems. I believe in learning by doing — always pushing boundaries with real hardware.
+                    </p>
+                    <div class="about-info-grid">
+                        <div class="info-item"><span class="info-label"><i class="fa-solid fa-user"></i>
+                                Name</span><span class="info-value">Shaik Abdul Rahiman</span></div>
+                        <div class="info-item"><span class="info-label"><i class="fa-solid fa-cake-candles"></i>
+                                Age</span><span class="info-value">21 Years</span></div>
+                        <div class="info-item"><span class="info-label"><i class="fa-solid fa-map-pin"></i>
+                                Location</span><span class="info-value">Rajam, Vizianagaram, AP</span></div>
+                        <div class="info-item"><span class="info-label"><i class="fa-solid fa-graduation-cap"></i>
+                                Degree</span><span class="info-value">B.Tech ECE (2027)</span></div>
+                        <div class="info-item"><span class="info-label"><i class="fa-solid fa-star"></i>
+                                CGPA</span><span class="info-value">8.1 / 10.0</span></div>
+                        <div class="info-item"><span class="info-label"><i class="fa-solid fa-circle-check"></i>
+                                Status</span><span class="info-value" style="color:var(--green)">Open to Work</span>
+                        </div>
+                    </div>
+                    <div class="about-actions">
+                        <a href="#contact" class="btn btn-primary" id="about-contact-btn"><span>Let's Connect</span><i
+                                class="fa-solid fa-arrow-right"></i></a>
+                        <a href="resume.pdf" class="btn btn-outline" id="about-resume-btn" download><i
+                                class="fa-solid fa-file-arrow-down"></i><span>Download CV</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========== SKILLS =========== -->
+    <section id="skills" class="section section-dark" aria-label="Skills section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">02 — Skills</span>
+                <h2 class="section-title">Technical Arsenal</h2>
+                <p class="section-subtitle">Hardware, embedded, IoT, and systems skills I use to build real-world
+                    solutions.</p>
+            </div>
+            <div class="skills-tabs">
+                <button class="skill-tab active" data-tab="all" id="skills-tab-all">All</button>
+                <button class="skill-tab" data-tab="embedded" id="skills-tab-embedded">Embedded</button>
+                <button class="skill-tab" data-tab="iot" id="skills-tab-iot">IoT & Comm</button>
+                <button class="skill-tab" data-tab="hardware" id="skills-tab-hardware">Hardware</button>
+                <button class="skill-tab" data-tab="systems" id="skills-tab-systems">OS & Systems</button>
+            </div>
+            <div class="skills-showcase" id="skills-showcase">
+
+                <!-- Embedded -->
+                <div class="skill-card" data-category="embedded" id="skill-esp32">
+                    <div class="skill-card-inner">
+                        <div class="skill-icon" style="--c:#00d4aa"><i class="fa-solid fa-microchip"></i></div>
+                        <div class="skill-info"><span class="skill-name">ESP32 / ESP8266</span><span
+                                class="skill-level">Advanced</span></div>
+                        <div class="skill-bar-wrap">
+                            <div class="skill-bar" data-w="88"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card" data-category="embedded" id="skill-arduino">
+                    <div class="skill-card-inner">
+                        <div class="skill-icon" style="--c:#00979d"><i class="fa-solid fa-circle-dot"></i></div>
+                        <div class="skill-info"><span class="skill-name">Arduino</span><span
+                                class="skill-level">Intermediate → Advanced</span></div>
+                        <div class="skill-bar-wrap">
+                            <div class="skill-bar" data-w="82"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card" data-category="embedded" id="skill-embeddedc">
+                    <div class="skill-card-inner">
+                        <div class="skill-icon" style="--c:#6c63ff"><i class="fa-solid fa-code"></i></div>
+                        <div class="skill-info"><span class="skill-name">C / Embedded C</span><span
+                                class="skill-level">Intermediate</span></div>
+                        <div class="skill-bar-wrap">
+                            <div class="skill-bar" data-w="74"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- IoT & Comm -->
+                <div class="skill-card" data-category="iot" id="skill-mqtt">
+                    <div class="skill-card-inner">
+                        <div class="skill-icon" style="--c:#f59e0b"><i class="fa-solid fa-tower-broadcast"></i></div>
+                        <div class="skill-info"><span class="skill-name">MQTT</span><span
+                                class="skill-level">Intermediate</span></div>
+                        <div class="skill-bar-wrap">
+                            <div class="skill-bar" data-w="72"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card" data-category="iot" id="skill-modbus">
+                    <div class="skill-card-inner">
+                        <div class="skill-icon" style="--c:#ec4899"><i class="fa-solid fa-network-wired"></i></div>
+                        <div class="skill-info"><span class="skill-name">Modbus</span><span
+                                class="skill-level">Intermediate</span></div>
+                        <div class="skill-bar-wrap">
+                            <div class="skill-bar" data-w="68"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card" data-category="iot" id="skill-uart">
+                    <div class="skill-card-inner">
+                        <div class="skill-icon" style="--c:#8b5cf6"><i class="fa-solid fa-arrows-left-right"></i></div>
+                        <div class="skill-info"><span class="skill-name">UART</span><span
+                                class="skill-level">Intermediate</span></div>
+                        <div class="skill-bar-wrap">
+                            <div class="skill-bar" data-w="70"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card" data-category="iot" id="skill-firebase">
+                    <div class="skill-card-inner">
+                        <div class="skill-icon" style="--c:#ffca28"><i class="fa-solid fa-fire"></i></div>
+                        <div class="skill-info"><span class="skill-name">Firebase</span><span
+                                class="skill-level">Intermediate</span></div>
+                        <div class="skill-bar-wrap">
+                            <div class="skill-bar" data-w="72"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card" data-category="iot" id="skill-blynk">
+                    <div class="skill-card-inner">
+                        <div class="skill-icon" style="--c:#23c48e"><i class="fa-solid fa-mobile-screen"></i></div>
+                        <div class="skill-info"><span class="skill-name">Blynk IoT</span><span
+                                class="skill-level">Intermediate</span></div>
+                        <div class="skill-bar-wrap">
+                            <div class="skill-bar" data-w="68"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hardware -->
+                <div class="skill-card" data-category="hardware" id="skill-pcb">
+                    <div class="skill-card-inner">
+                        <div class="skill-icon" style="--c:#00d4aa"><i class="fa-solid fa-layer-group"></i></div>
+                        <div class="skill-info"><span class="skill-name">PCB Design</span><span
+                                class="skill-level">Intermediate</span></div>
+                        <div class="skill-bar-wrap">
+                            <div class="skill-bar" data-w="70"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card" data-category="hardware" id="skill-sensor">
+                    <div class="skill-card-inner">
+                        <div class="skill-icon" style="--c:#f59e0b"><i class="fa-solid fa-gauge-high"></i></div>
+                        <div class="skill-info"><span class="skill-name">Sensor Integration</span><span
+                                class="skill-level">Advanced</span></div>
+                        <div class="skill-bar-wrap">
+                            <div class="skill-bar" data-w="85"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card" data-category="hardware" id="skill-circuit">
+                    <div class="skill-card-inner">
+                        <div class="skill-icon" style="--c:#6c63ff"><i class="fa-solid fa-bolt"></i></div>
+                        <div class="skill-info"><span class="skill-name">Circuit Design</span><span
+                                class="skill-level">Intermediate</span></div>
+                        <div class="skill-bar-wrap">
+                            <div class="skill-bar" data-w="72"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- OS & Systems -->
+                <div class="skill-card" data-category="systems" id="skill-qnx">
+                    <div class="skill-card-inner">
+                        <div class="skill-icon" style="--c:#ef4444"><i class="fa-solid fa-gears"></i></div>
+                        <div class="skill-info"><span class="skill-name">QNX RTOS</span><span
+                                class="skill-level">Beginner → Intermediate</span></div>
+                        <div class="skill-bar-wrap">
+                            <div class="skill-bar" data-w="45"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card" data-category="systems" id="skill-can">
+                    <div class="skill-card-inner">
+                        <div class="skill-icon" style="--c:#f59e0b"><i class="fa-solid fa-car"></i></div>
+                        <div class="skill-info"><span class="skill-name">CAN Protocol</span><span
+                                class="skill-level">Intermediate</span></div>
+                        <div class="skill-bar-wrap">
+                            <div class="skill-bar" data-w="60"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card" data-category="systems" id="skill-linux">
+                    <div class="skill-card-inner">
+                        <div class="skill-icon" style="--c:#fcc624"><i class="fa-brands fa-linux"></i></div>
+                        <div class="skill-info"><span class="skill-name">Ubuntu Linux</span><span
+                                class="skill-level">Intermediate</span></div>
+                        <div class="skill-bar-wrap">
+                            <div class="skill-bar" data-w="68"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card" data-category="embedded systems" id="skill-edgeai">
+                    <div class="skill-card-inner">
+                        <div class="skill-icon" style="--c:#8b5cf6"><i class="fa-solid fa-brain"></i></div>
+                        <div class="skill-info"><span class="skill-name">Edge AI</span><span
+                                class="skill-level">Beginner → Intermediate</span></div>
+                        <div class="skill-bar-wrap">
+                            <div class="skill-bar" data-w="45"></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =========== PROJECTS =========== -->
+    <section id="projects" class="section" aria-label="Projects section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">03 — Projects</span>
+                <h2 class="section-title">What I've Built</h2>
+                <p class="section-subtitle">Hardware and IoT solutions solving real-world problems.</p>
+            </div>
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all" id="proj-filter-all">All</button>
+                <button class="filter-btn" data-filter="iot" id="proj-filter-iot">IoT</button>
+                <button class="filter-btn" data-filter="hardware" id="proj-filter-hardware">Hardware</button>
+                <button class="filter-btn" data-filter="ai" id="proj-filter-ai">AI / IIoT</button>
+            </div>
+            <div class="projects-grid" id="projects-grid">
+
+                <article class="project-card" data-filter="iot" id="proj-buspass">
+                    <div class="project-card-inner">
+                        <div class="project-front">
+                            <div class="proj-icon-wrap" style="--pc:#6c63ff"><i class="fa-solid fa-id-card"></i></div>
+                            <div class="proj-tags">
+                                <span class="proj-tag">ESP32</span><span class="proj-tag">MFRC522</span><span
+                                    class="proj-tag">Firebase</span>
+                            </div>
+                            <h3 class="proj-title">Smart Bus Pass Verification System</h3>
+                            <p class="proj-desc">RFID-based student bus pass verification with real-time Firebase
+                                database integration. Patent filed for this innovation.</p>
+                            <div class="proj-meta">
+                                <span><i class="fa-solid fa-award"></i> Patent Filed</span>
+                                <span><i class="fa-solid fa-trophy"></i> Prize Winner</span>
+                            </div>
+                        </div>
+                        <div class="project-back">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li><i class="fa-solid fa-check"></i> RFID card scan & verify instantly</li>
+                                <li><i class="fa-solid fa-check"></i> Real-time Firebase database sync</li>
+                                <li><i class="fa-solid fa-check"></i> Patent filed — original innovation</li>
+                                <li><i class="fa-solid fa-check"></i> ESP32 powered low-power design</li>
+                                <li><i class="fa-solid fa-check"></i> Scalable to multi-bus routes</li>
+                            </ul>
+                            <div class="proj-links">
+                                <a href="https://github.com/abdul22012k5" class="proj-link" id="proj-buspass-github"><i
+                                        class="fa-brands fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-filter="hardware" id="proj-pcb">
+                    <div class="project-card-inner">
+                        <div class="project-front">
+                            <div class="proj-icon-wrap" style="--pc:#00d4aa"><i class="fa-solid fa-layer-group"></i>
+                            </div>
+                            <div class="proj-tags">
+                                <span class="proj-tag">PCB Design</span><span class="proj-tag">ESP32</span><span
+                                    class="proj-tag">Relay</span>
+                            </div>
+                            <h3 class="proj-title">Multi-Channel Relay PCB (2CH & 4CH)</h3>
+                            <p class="proj-desc">Designed 2-channel and 4-channel relay PCB layouts for automation
+                                systems integrated with ESP32 for IoT control.</p>
+                            <div class="proj-meta">
+                                <span><i class="fa-solid fa-star"></i> Hardware Design</span>
+                                <span><i class="fa-solid fa-microchip"></i> PCB Layout</span>
+                            </div>
+                        </div>
+                        <div class="project-back">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li><i class="fa-solid fa-check"></i> 2-channel & 4-channel variants</li>
+                                <li><i class="fa-solid fa-check"></i> ESP32 integration for IoT control</li>
+                                <li><i class="fa-solid fa-check"></i> Optocoupler isolation for safety</li>
+                                <li><i class="fa-solid fa-check"></i> Compact, producible PCB layout</li>
+                                <li><i class="fa-solid fa-check"></i> Suitable for home & industrial use</li>
+                            </ul>
+                            <div class="proj-links">
+                                <a href="https://github.com/abdul22012k5" class="proj-link" id="proj-pcb-github"><i
+                                        class="fa-brands fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-filter="iot" id="proj-sewage">
+                    <div class="project-card-inner">
+                        <div class="project-front">
+                            <div class="proj-icon-wrap" style="--pc:#f59e0b"><i class="fa-solid fa-wind"></i></div>
+                            <div class="proj-tags">
+                                <span class="proj-tag">ESP32</span><span class="proj-tag">MQ2/3/7</span><span
+                                    class="proj-tag">Firebase</span>
+                            </div>
+                            <h3 class="proj-title">Sewage Gas Monitoring System</h3>
+                            <p class="proj-desc">Multi-sensor system detecting CO, methane, and ammonia levels in sewer
+                                environments with cloud logging and real-time alerts.</p>
+                            <div class="proj-meta">
+                                <span><i class="fa-solid fa-shield-halved"></i> Safety System</span>
+                                <span><i class="fa-solid fa-cloud"></i> Cloud Logging</span>
+                            </div>
+                        </div>
+                        <div class="project-back">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li><i class="fa-solid fa-check"></i> CO, CH₄ & NH₃ detection</li>
+                                <li><i class="fa-solid fa-check"></i> Firebase real-time cloud logging</li>
+                                <li><i class="fa-solid fa-check"></i> Threshold-based alert system</li>
+                                <li><i class="fa-solid fa-check"></i> Multi-sensor data fusion</li>
+                                <li><i class="fa-solid fa-check"></i> Low-power ESP32 operation</li>
+                            </ul>
+                            <div class="proj-links">
+                                <a href="https://github.com/abdul22012k5" class="proj-link" id="proj-sewage-github"><i
+                                        class="fa-brands fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-filter="ai" id="proj-coldchain">
+                    <div class="project-card-inner">
+                        <div class="project-front">
+                            <div class="proj-icon-wrap" style="--pc:#8b5cf6"><i class="fa-solid fa-snowflake"></i></div>
+                            <div class="proj-tags">
+                                <span class="proj-tag">IIoT</span><span class="proj-tag">Edge AI</span><span
+                                    class="proj-tag">Blockchain</span>
+                            </div>
+                            <h3 class="proj-title">Predictive IIoT Cold Chain Monitor</h3>
+                            <p class="proj-desc">On-device Edge AI with blockchain audit trails for secure, predictive
+                                cold chain monitoring — preventing spoilage in real time.</p>
+                            <div class="proj-meta">
+                                <span><i class="fa-solid fa-brain"></i> Edge AI</span>
+                                <span><i class="fa-solid fa-link"></i> Blockchain</span>
+                            </div>
+                        </div>
+                        <div class="project-back">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li><i class="fa-solid fa-check"></i> On-device AI inference</li>
+                                <li><i class="fa-solid fa-check"></i> Blockchain tamper-proof audit trail</li>
+                                <li><i class="fa-solid fa-check"></i> Predictive spoilage alerts</li>
+                                <li><i class="fa-solid fa-check"></i> IIoT communication protocols</li>
+                                <li><i class="fa-solid fa-check"></i> Real-time temperature tracking</li>
+                            </ul>
+                            <div class="proj-links">
+                                <a href="https://github.com/abdul22012k5" class="proj-link"
+                                    id="proj-coldchain-github"><i class="fa-brands fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-filter="iot" id="proj-airquality">
+                    <div class="project-card-inner">
+                        <div class="project-front">
+                            <div class="proj-icon-wrap" style="--pc:#10b981"><i class="fa-solid fa-leaf"></i></div>
+                            <div class="proj-tags">
+                                <span class="proj-tag">Arduino</span><span class="proj-tag">Gas Sensors</span><span
+                                    class="proj-tag">IoT</span>
+                            </div>
+                            <h3 class="proj-title">Air Quality Monitoring System</h3>
+                            <p class="proj-desc">Environmental pollution monitoring system built for the Diploma final
+                                project. Tracks air quality indices using multiple gas sensors in real time.</p>
+                            <div class="proj-meta">
+                                <span><i class="fa-solid fa-graduation-cap"></i> Diploma Project</span>
+                                <span><i class="fa-solid fa-smog"></i> Environmental</span>
+                            </div>
+                        </div>
+                        <div class="project-back">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li><i class="fa-solid fa-check"></i> Multi-pollutant sensor array</li>
+                                <li><i class="fa-solid fa-check"></i> Real-time AQI calculation</li>
+                                <li><i class="fa-solid fa-check"></i> LCD display & serial logging</li>
+                                <li><i class="fa-solid fa-check"></i> Arduino-based portable design</li>
+                                <li><i class="fa-solid fa-check"></i> Diploma final year project</li>
+                            </ul>
+                            <div class="proj-links">
+                                <a href="https://github.com/abdul22012k5" class="proj-link" id="proj-air-github"><i
+                                        class="fa-brands fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =========== EXPERIENCE =========== -->
+    <section id="experience" class="section section-dark" aria-label="Experience section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">04 — Experience</span>
+                <h2 class="section-title">Where I've Worked</h2>
+            </div>
+            <div class="timeline" id="timeline">
+
+                <div class="timeline-item" id="exp-cems">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-company-logo" style="--lc:#00d4aa"><i class="fa-solid fa-industry"></i>
+                            </div>
+                            <div>
+                                <h3 class="timeline-role">IoT & Embedded Systems Intern</h3>
+                                <span class="timeline-company">CEMS Company</span>
+                            </div>
+                        </div>
+                        <span class="timeline-date"><i class="fa-regular fa-calendar"></i> June 2024 (1 Month)</span>
+                        <p class="timeline-desc">Worked on industrial IoT communication systems at CEMS. Developed
+                            embedded communication protocols and gained hands-on experience with industrial-grade IoT
+                            systems, integrating MQTT for real-time data exchange and Modbus for device communication.
+                        </p>
+                        <div class="timeline-tags">
+                            <span>MQTT</span><span>Modbus</span><span>UART</span><span>Embedded C</span><span>IoT</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" id="exp-current">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-company-logo" style="--lc:#f59e0b"><i class="fa-solid fa-car"></i>
+                            </div>
+                            <div>
+                                <h3 class="timeline-role">Self-Directed Research — Automotive Embedded</h3>
+                                <span class="timeline-company">Personal Projects & Labs</span>
+                            </div>
+                        </div>
+                        <span class="timeline-date"><i class="fa-regular fa-calendar"></i> 2024 — Present</span>
+                        <p class="timeline-desc">Independently exploring QNX RTOS for automotive applications, hands-on
+                            work with CAN protocol communication systems, and developing in Ubuntu Linux environments.
+                            Focused on automotive embedded systems and real-time communication for future career goals.
+                        </p>
+                        <div class="timeline-tags">
+                            <span>QNX RTOS</span><span>CAN
+                                Protocol</span><span>Linux</span><span>Automotive</span><span>Real-Time Systems</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =========== ACHIEVEMENTS =========== -->
+    <section id="achievements" class="section" aria-label="Achievements section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">05 — Achievements</span>
+                <h2 class="section-title">Awards & Recognition</h2>
+            </div>
+            <div class="achievements-grid">
+
+                <div class="ach-card" id="ach-stepcon">
+                    <div class="ach-icon" style="--ac:#f59e0b"><i class="fa-solid fa-trophy"></i></div>
+                    <div class="ach-content">
+                        <h3>STEPCON GMRIT — Project Expo</h3>
+                        <span class="ach-badge winner">🥇 1st Prize — ₹10,000</span>
+                        <p>Won 1st place at STEPCON 2025, GMRIT (February 2025) for the Smart Bus Pass Verification
+                            System project.</p>
+                    </div>
+                </div>
+
+                <div class="ach-card" id="ach-roborace">
+                    <div class="ach-icon" style="--ac:#6c63ff"><i class="fa-solid fa-robot"></i></div>
+                    <div class="ach-content">
+                        <h3>Robo Race — ANITS Vizag</h3>
+                        <span class="ach-badge winner">🥇 1st Prize</span>
+                        <p>Won 1st place at the Robo Race competition held at ANITS, Visakhapatnam (March 2025).</p>
+                    </div>
+                </div>
+
+                <div class="ach-card" id="ach-anits">
+                    <div class="ach-icon" style="--ac:#ec4899"><i class="fa-solid fa-medal"></i></div>
+                    <div class="ach-content">
+                        <h3>Project Expo — ANITS Vizag</h3>
+                        <span class="ach-badge scholar">🥈 2nd Prize — ₹4,000</span>
+                        <p>Secured 2nd place at the Project Expo held at ANITS, Visakhapatnam for innovative IoT project
+                            work.</p>
+                    </div>
+                </div>
+
+                <div class="ach-card" id="ach-visakha">
+                    <div class="ach-icon" style="--ac:#10b981"><i class="fa-solid fa-award"></i></div>
+                    <div class="ach-content">
+                        <h3>Project Expo — Visakha Institute</h3>
+                        <span class="ach-badge selected">🥈 2nd Prize — ₹2,000</span>
+                        <p>Awarded 2nd place at Visakha Institute's Project Expo for embedded systems and IoT
+                            innovation.</p>
+                    </div>
+                </div>
+
+                <div class="ach-card" id="ach-patent">
+                    <div class="ach-icon" style="--ac:#8b5cf6"><i class="fa-solid fa-file-shield"></i></div>
+                    <div class="ach-content">
+                        <h3>Patent Filed</h3>
+                        <span class="ach-badge published">📄 Patent Holder</span>
+                        <p>Filed a patent for the Smart Bus Pass Verification System — an RFID-based student transit
+                            verification innovation.</p>
+                    </div>
+                </div>
+
+                <div class="ach-card" id="ach-paper">
+                    <div class="ach-icon" style="--ac:#f59e0b"><i class="fa-solid fa-seedling"></i></div>
+                    <div class="ach-content">
+                        <h3>Term Paper — Aeroponics System</h3>
+                        <span class="ach-badge selected">📝 Research Paper</span>
+                        <p>Authored a term paper on Aeroponics systems — exploring IoT-integrated soilless farming as an
+                            agricultural innovation.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="section-header" style="margin-top:5rem">
+                <h2 class="section-title" style="font-size:1.8rem">Certifications</h2>
+            </div>
+            <div class="certs-grid">
+                <div class="cert-card" id="cert-lt-iot">
+                    <div class="cert-logo" style="--cc:#00d4aa"><i class="fa-solid fa-wifi"></i></div>
+                    <div>
+                        <h4>IoT Certification</h4><span>L&T EduTech — Industrial IoT</span>
+                    </div>
+                </div>
+                <div class="cert-card" id="cert-lt-linux">
+                    <div class="cert-logo" style="--cc:#fcc624"><i class="fa-brands fa-linux"></i></div>
+                    <div>
+                        <h4>Linux OS Certification</h4><span>L&T EduTech — Linux Fundamentals</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========== EDUCATION =========== -->
+    <section id="education" class="section section-dark" aria-label="Education section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">06 — Education</span>
+                <h2 class="section-title">Academic Journey</h2>
+            </div>
+            <div class="edu-grid">
+                <div class="edu-card" id="edu-btech">
+                    <div class="edu-year">2023 — 2027</div>
+                    <div class="edu-content">
+                        <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <h3>B.Tech — Electronics & Communication Engineering</h3>
+                        <span class="edu-institution">GMR Institute of Technology (GMRIT), Rajam</span>
+                        <div class="edu-grade"><span>CGPA:</span><strong>8.1 / 10.0</strong></div>
+                        <p>Relevant Coursework: Embedded Systems, Digital Electronics, Signals & Systems,
+                            Microprocessors, Communication Systems, IoT, VLSI Design, Control Systems.</p>
+                        <div class="edu-activities">
+                            <span>🏆 Project Expo Winner</span>
+                            <span>🔬 IoT Research</span>
+                            <span>📄 Patent Holder</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="edu-card" id="edu-diploma">
+                    <div class="edu-year">2020 — 2023</div>
+                    <div class="edu-content">
+                        <div class="edu-icon"><i class="fa-solid fa-school"></i></div>
+                        <h3>Diploma — Electronics & Communication Engineering</h3>
+                        <span class="edu-institution">Dr. B.R. Ambedkar GMR Polytechnic, Bommuru, Rajahmundry</span>
+                        <div class="edu-grade"><span>Percentage:</span><strong>87.4%</strong></div>
+                        <p>Specialized in electronics and communication fundamentals. Built the Air Quality Monitoring
+                            System as the final-year diploma project using Arduino and sensor arrays.</p>
+                        <div class="edu-activities">
+                            <span>🛠️ Diploma Project</span>
+                            <span>⚡ Electronics Lab</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="edu-card" id="edu-school">
+                    <div class="edu-year">Completed 2020</div>
+                    <div class="edu-content">
+                        <div class="edu-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <h3>Secondary School (SSC / Class X)</h3>
+                        <span class="edu-institution">St. Anne's High School, Chintapalli</span>
+                        <div class="edu-grade"><span>GPA:</span><strong>8.5 / 10.0</strong></div>
+                        <p>Completed secondary education at St. Anne's High School with strong fundamentals in
+                            mathematics and science. Foundation for engineering career path.</p>
+                        <div class="edu-activities">
+                            <span>🔬 Science Foundation</span>
+                            <span>📐 Math Enthusiast</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========== CONTACT =========== -->
+    <section id="contact" class="section" aria-label="Contact section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">07 — Contact</span>
+                <h2 class="section-title">Let's Build Together</h2>
+                <p class="section-subtitle">Have a project, internship opportunity, or just want to collaborate? I'd
+                    love to hear from you.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card" id="contact-email-card">
+                        <div class="contact-card-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4><a href="mailto:skabdulrahiman539@gmail.com">skabdulrahiman539@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-card" id="contact-phone-card">
+                        <div class="contact-card-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <h4>Phone</h4><a href="tel:+917981244581">+91 79812 44581</a>
+                        </div>
+                    </div>
+                    <div class="contact-card" id="contact-location-card">
+                        <div class="contact-card-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <h4>Location</h4><span>Rajam, Vizianagaram Dist., Andhra Pradesh</span>
+                        </div>
+                    </div>
+                    <div class="contact-socials">
+                        <a href="https://github.com/abdul22012k5" target="_blank" class="contact-social"
+                            id="contact-github"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/shaik-abdul-rahiman-256409334/" target="_blank"
+                            class="contact-social" id="contact-linkedin"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="mailto:skabdulrahiman539@gmail.com" class="contact-social" id="contact-email-icon"><i
+                                class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="contact-name">Full Name</label>
+                        <input type="text" id="contact-name" name="name" placeholder="John Doe" required
+                            autocomplete="name" />
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-email">Email Address</label>
+                        <input type="email" id="contact-email" name="email" placeholder="john@example.com" required
+                            autocomplete="email" />
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-subject">Subject</label>
+                        <input type="text" id="contact-subject" name="subject"
+                            placeholder="Internship Opportunity / Project Collaboration" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-message">Message</label>
+                        <textarea id="contact-message" name="message"
+                            placeholder="Tell me about your project or opportunity..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" id="contact-submit">
+                        <span>Send Message</span><i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                    <p class="form-note" id="form-note"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========== FOOTER =========== -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <a href="#hero" class="nav-logo footer-logo">
+                    <span class="logo-bracket">&lt;</span><span class="logo-name">Abdul Rahiman</span><span
+                        class="logo-bracket"> /&gt;</span>
+                </a>
+                <p class="footer-text">Designed & Built with ❤️ by Shaik Abdul Rahiman · B.Tech ECE, GMRIT '27</p>
+                <div class="footer-links">
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2025 Shaik Abdul Rahiman. All rights reserved.</span>
+                <span>Made with HTML, CSS & Three.js</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
